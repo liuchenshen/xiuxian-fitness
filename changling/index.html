@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>长明 · 人间守火录</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 水墨背景 -->
+<div class="bg-art" aria-hidden="true">
+  <div class="bg-sun"></div>
+  <div class="bg-birds">
+    <svg viewBox="0 0 120 40"><path d="M4 22 Q14 12 24 22 Q14 18 4 22 M24 22 Q34 12 44 22 M70 14 Q78 6 86 14 Q78 11 70 14 M86 14 Q94 6 102 14" fill="none" stroke="#3a352c" stroke-width="1.4" stroke-linecap="round" opacity=".45"/></svg>
+  </div>
+  <svg class="bg-mountains" viewBox="0 0 1440 420" preserveAspectRatio="none">
+    <path d="M0 300 L120 240 C180 200 220 250 300 220 L420 160 L520 230 L640 190 L760 250 L900 170 L1040 240 L1160 200 L1290 260 L1440 210 L1440 420 L0 420 Z" fill="#8a968f" opacity=".30"/>
+    <path d="M0 340 C120 310 200 350 320 300 C420 260 480 320 600 300 L760 240 L880 320 L1020 280 L1140 340 L1300 300 L1440 330 L1440 420 L0 420 Z" fill="#5c6a63" opacity=".34"/>
+    <path d="M0 380 C160 350 260 390 420 360 C560 330 640 380 780 360 C920 340 1000 390 1150 365 C1280 345 1360 385 1440 370 L1440 420 L0 420 Z" fill="#2c3530" opacity=".52"/>
+  </svg>
+</div>
+
+<!-- SVG 渐变定义 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="gGlow" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#ffc56b" stop-opacity=".55"/>
+      <stop offset="45%" stop-color="#e8843a" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#e8843a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gFlameOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="55%" stop-color="#ee7a2c"/>
+      <stop offset="100%" stop-color="#c9452a"/>
+    </linearGradient>
+    <linearGradient id="gFlameMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe29a"/>
+      <stop offset="60%" stop-color="#ffb347"/>
+      <stop offset="100%" stop-color="#f08a2e"/>
+    </linearGradient>
+    <radialGradient id="gCore" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#fffbe8"/>
+      <stop offset="70%" stop-color="#ffe9a8"/>
+      <stop offset="100%" stop-color="#ffd27a" stop-opacity=".6"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<!-- 顶栏 -->
+<header id="topbar" class="topbar hidden">
+  <div class="brand">
+    <div class="seal seal-sm">长明</div>
+    <div class="brand-text"><h1>长明</h1><p>人间守火录</p></div>
+  </div>
+  <div class="top-realm" id="topRealm"></div>
+  <div class="top-xp" id="topXp"></div>
+  <div class="top-right">
+    <span class="chip chip-coin" id="topCoins"></span>
+    <span class="chip chip-date" id="topDate"></span>
+    <button class="btn-line" id="btnSettings" type="button">设置</button>
+  </div>
+</header>
+
+<!-- 导航 -->
+<nav id="tabs" class="tabs hidden" aria-label="主导航">
+  <button type="button" class="tab-btn active" data-tab="dongfu"><i>炉</i><span>洞府</span></button>
+  <button type="button" class="tab-btn" data-tab="gongke"><i>课</i><span>功课</span></button>
+  <button type="button" class="tab-btn" data-tab="gongge"><i>法</i><span>功阁</span></button>
+  <button type="button" class="tab-btn" data-tab="xingji"><i>迹</i><span>行迹</span></button>
+  <button type="button" class="tab-btn" data-tab="xiuxing"><i>境</i><span>修行</span></button>
+</nav>
+
+<!-- 主内容 -->
+<main id="app" class="wrap"></main>
+
+<footer id="footer" class="footer hidden">长明 · 人间守火录 &nbsp;|&nbsp; 久坐火将熄，起身续长明 &nbsp;|&nbsp; 数据仅保存在本机</footer>
+
+<!-- 桌面命火 -->
+<aside id="pet" class="pet hidden" aria-live="polite">
+  <div id="petBubble" class="pet-bubble hidden"></div>
+  <div id="petMenu" class="pet-menu hidden"></div>
+  <button id="petWidget" class="pet-widget" type="button" title="守火钟 · 点击打开菜单">
+    <span class="pet-halo"></span>
+    <span class="pet-flame" id="petFlame"></span>
+    <span class="pet-time" id="petTime">已坐 00:00</span>
+    <span class="pet-state" id="petState">守火钟</span>
+  </button>
+</aside>
+
+<div id="modalRoot"></div>
+<div id="toastRoot" class="toast-root"></div>
+
+<script src="js/game.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

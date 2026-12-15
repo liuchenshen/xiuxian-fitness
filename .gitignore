@@ -1,0 +1,14 @@
+# 本地工具 / 项目记忆
+.workbuddy/
+
+# 测试产物（截图、临时浏览器配置、下载的备份）
+changling/tests/shots/
+changling/tests/.profile/
+changling/tests/downloads/
+changling/tests/*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
