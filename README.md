@@ -6,10 +6,13 @@
 
 纯静态网页游戏：**无需安装、无需联网、无第三方依赖**，双击 `changling/index.html` 即可在 Chrome / Edge 中游玩；进度保存在浏览器 `localStorage`。
 
+**在线试玩（GitHub Pages）**：<https://liuchenshen.github.io/xiuxian-fitness/> （根 `index.html` 会跳转到 `changling/`）
+
 ## 仓库内容
 
 ```
 .
+├─ index.html                          Pages 根入口（跳转到 changling/）
 ├─ changling/                         第一版可运行网页游戏
 │  ├─ index.html                      入口页（双击即玩）
 │  ├─ style.css                       国风水墨主题与动画
